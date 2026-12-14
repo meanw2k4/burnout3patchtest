@@ -1,0 +1,47 @@
+gametitle=Burnout 3: Takedown (U) (SLUS-21050)
+
+[120 FPS - Half Tick]
+description=Patch for 120 fps.
+author=ChatGPT-6.2
+patch=3,EE,004858C0,word,3C08004F
+patch=3,EE,004858C4,word,9109B1E0
+patch=3,EE,004858C8,word,1120000F
+patch=3,EE,004858CC,word,00000000
+patch=3,EE,004858D0,word,27BDFFC0
+patch=3,EE,004858D4,word,FFBF0038
+patch=3,EE,004858D8,word,0C0DD95C
+patch=3,EE,004858DC,word,00000000
+patch=3,EE,004858E0,word,3C080048
+patch=3,EE,004858E4,word,8D095910
+patch=3,EE,004858E8,word,31290001
+patch=3,EE,004858EC,word,00491021
+patch=3,EE,004858F0,word,30490001
+patch=3,EE,004858F4,word,AD095910
+patch=3,EE,004858F8,word,00021042
+patch=3,EE,004858FC,word,DFBF0038
+patch=3,EE,00485900,word,03E00008
+patch=3,EE,00485904,word,27BD0040
+patch=3,EE,00485908,word,080DD95C
+patch=3,EE,0048590C,word,00000000
+patch=3,EE,00485910,word,00000000
+patch=3,EE,E0020C0D,extended,00132F5E
+patch=3,EE,E001D95C,extended,00132F5C
+patch=3,EE,20132F5C,extended,0C121630
+patch=3,EE,E0020C0D,extended,00132F76
+patch=3,EE,E001D95C,extended,00132F74
+patch=3,EE,20132F74,extended,0C121630
+
+[Disable Race AI Rubber-Banding]
+description=Disables race catch-up bonuses and player-dependent AI pace limits.
+author=ChatGPT-6.2
+patch=1,EE,001440E0,word,00000000
+patch=1,EE,00144EA8,word,10000050
+patch=1,EE,00145A50,word,00000000
+patch=1,EE,00145A84,word,E6140A08
+
+[Disable Race Traffic]
+description=Prevents civilian traffic from spawning outside Crash mode.
+author=ChatGPT-6.2
+patch=1,EE,0016769C,word,904363B8
+patch=1,EE,001676A4,word,38630001
+patch=1,EE,001676AC,word,A04363BE
